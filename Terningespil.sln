@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terningespil", "Terningespil\Terningespil.csproj", "{713CDE8B-6CBE-46A5-9598-B2CF4DFECE00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{713CDE8B-6CBE-46A5-9598-B2CF4DFECE00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{713CDE8B-6CBE-46A5-9598-B2CF4DFECE00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{713CDE8B-6CBE-46A5-9598-B2CF4DFECE00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{713CDE8B-6CBE-46A5-9598-B2CF4DFECE00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
